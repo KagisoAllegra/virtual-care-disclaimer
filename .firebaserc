@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "afrocentric-amp"
+  },
+  "targets": {
+    "afrocentric-amp": {
+      "hosting": {
+        "public": [
+          "amp-fdh-vc-disclaimer"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
